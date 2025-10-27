@@ -1,0 +1,29 @@
+http – Displays only HTTP protocol packets.
+Used to analyze unencrypted web traffic (port 80 by default).
+
+tcp.port == 80 – Shows all TCP packets where the port number is 80.
+Helps monitor HTTP communication between client and server.
+
+udp.port == 80 – Captures UDP packets on port 80.
+Rarely used, but can show custom or misconfigured web services using UDP.
+
+tls – Filters packets related to the TLS (Transport Layer Security) protocol.
+Used to inspect encrypted HTTPS traffic handshakes and certificates.
+
+ssl – Legacy filter name for TLS packets.
+Still works for backward compatibility with older Wireshark versions.
+
+tcp.flags.syn == 1 – Displays TCP packets with the SYN flag set.
+Useful for identifying TCP connection initiation attempts.
+
+tcp.flags.ack == 1 – Shows TCP packets that have the ACK flag set.
+Used to verify acknowledgment of sent data or connection establishment.
+
+udp.port == 53 – Captures DNS requests and responses using UDP.
+Commonly used to monitor domain name resolution traffic.
+
+dns – Displays all DNS protocol packets (UDP or TCP).
+Helps analyze name resolution queries and responses in detail.
+
+ip.addr == 192.168.0.1 – Filters all packets to or from IP address 192.168.0.1.
+Useful for focusing on traffic related to a specific device or router.
